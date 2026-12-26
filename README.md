@@ -173,37 +173,7 @@ I enjoy turning repetitive processes into intelligent workflows.
 
 ---
 
-## `06` — Featured Work
-
-<div align="center">
-
-<a href="https://github.com/itsmeisraa">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=itsmeisraa&repo=ViaHealth&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
-
-<a href="https://github.com/itsmeisraa">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=itsmeisraa&repo=Fret-Dz&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
-
-<a href="https://github.com/itsmeisraa">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=itsmeisraa&repo=ColorPicker&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
-
-<a href="https://github.com/itsmeisraa">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=itsmeisraa&repo=small-weather-app&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
-
-</div>
-
-<div align="center">
-
-[**Explore all my projects →**](https://github.com/itsmeisraa?tab=repositories)
-
-</div>
-
----
-
-## `07` — GitHub Activity
+## `06` — GitHub Activity
 
 <div align="center">
 
@@ -217,7 +187,7 @@ I enjoy turning repetitive processes into intelligent workflows.
 
 ---
 
-## `08` — Beyond the Screen
+## `07` — Beyond the Screen
 
 Not everything happens behind a keyboard.
 
@@ -227,7 +197,7 @@ Not everything happens behind a keyboard.
 
 ---
 
-## `09` — Let's Connect
+## `08` — Let's Connect
 
 <div align="center">
 
